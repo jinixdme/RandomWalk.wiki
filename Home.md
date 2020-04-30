@@ -1,7 +1,7 @@
-### First version with blue 5.000 dots
+### First version with 5.000 blue dots
 
 ![Sample output](https://github.com/jinixdme/RandomWalk/blob/master/sample_output.png)
 
-### From light to dark blue along a gradient with 50.000 small dots
+### Second version with 50.000 from light to dark blue small dots along a gradient
 
 ![Sample output version 2](https://github.com/jinixdme/RandomWalk/blob/master/sample_output2.png)
